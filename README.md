@@ -1,22 +1,34 @@
 <div align="center">
 
-# Ali
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6e40c9,50:1f6feb,100:0d1117&height=180&section=header&text=Ali&fontSize=70&fontColor=ffffff&animation=fadeIn&desc=Developer%20%C2%B7%20BloxMind&descAlignY=72&descSize=20" alt="Ali" />
 
-### YUouriii · Developer
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=6E40C9&center=true&vCenter=true&width=560&lines=Building+desktop+tools%2C+Android+apps+and+web+projects;Systems%2C+graphics+and+developer+tooling;C%2B%2B+%C2%B7+C%23+%C2%B7+Rust+%C2%B7+TypeScript+%C2%B7+Kotlin;Always+shipping+something+new" alt="Typing SVG" />
+</a>
 
-Building desktop tools, Android apps, and web projects.
-
-[![Follow on GitHub](https://img.shields.io/github/followers/YUouriii?style=social&label=Follow)](https://github.com/YUouriii)
-[![Organization](https://img.shields.io/badge/organization-BloxMind-6e40c9?style=flat-square&logo=github)](https://github.com/BloxMind-studio)
+<a href="https://github.com/YUouriii">
+  <img src="https://img.shields.io/badge/GitHub-YUouriii-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+</a>
+<a href="https://github.com/BloxMind-studio">
+  <img src="https://img.shields.io/badge/Organization-BloxMind-6e40c9?style=flat-square&logo=github&logoColor=white" alt="BloxMind" />
+</a>
+<img src="https://komarev.com/ghpvc/?username=YUouriii&label=Profile%20views&color=6e40c9&style=flat-square" alt="Profile views" />
+<a href="https://github.com/YUouriii?tab=followers">
+  <img src="https://img.shields.io/github/followers/YUouriii?label=Followers&style=flat-square&color=1f6feb" alt="Followers" />
+</a>
 
 </div>
 
-## About
+## About me
 
-I build software end to end, from low-level systems code to the interface on top of it. I like small, focused programs that do one thing well, and I share what I learn through open source.
+```text
+I build software end to end, from low-level systems code to the interface on top of it.
+I like small, focused programs that do one thing well, and I share what I learn through
+open source.
+```
 
 - Working across **C++**, **C#**, **Rust**, **TypeScript**, **Kotlin** and **Python**
-- Interested in graphics, systems, tooling and developer experience
+- Interested in **graphics**, **systems**, **tooling** and **developer experience**
 - Open to feedback, issues and pull requests on any of my repositories
 
 ## Tech stack
@@ -46,7 +58,24 @@ I build software end to end, from low-level systems code to the interface on top
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
 ![GitHub CLI](https://img.shields.io/badge/GitHub%20CLI-181717?style=for-the-badge&logo=github&logoColor=white)
 
-## Featured projects
+## Featured work
+
+<div align="center">
+
+<a href="https://github.com/YUouriii/PULSE-Launcher">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YUouriii&repo=PULSE-Launcher&theme=tokyonight&hide_border=true" alt="PULSE" />
+</a>
+<a href="https://github.com/YUouriii/PrismOS">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YUouriii&repo=PrismOS&theme=tokyonight&hide_border=true" alt="PrismOS" />
+</a>
+<a href="https://github.com/YUouriii/PocketSLM">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YUouriii&repo=PocketSLM&theme=tokyonight&hide_border=true" alt="PocketSLM" />
+</a>
+<a href="https://github.com/YUouriii/Download-Manager">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YUouriii&repo=Download-Manager&theme=tokyonight&hide_border=true" alt="DM" />
+</a>
+
+</div>
 
 | Project | What it is | Stack |
 | --- | --- | --- |
@@ -57,9 +86,15 @@ I build software end to end, from low-level systems code to the interface on top
 | [**ProofLayer**](https://github.com/YUouriii/prooflayer) | Deterministic verification API: structured evidence becomes a `VERIFIED`, `FAILED` or `INCONCLUSIVE` verdict with a confidence value. No LLM decides the result. | TypeScript · Fastify · Prisma · PostgreSQL |
 | [**AnyPS5**](https://github.com/YUouriii/AnyPS5) | Contributor to AnyPS5, a tool that ports PS5 executables to native Linux and Windows programs. My pull requests fix documentation gaps in the relinker's option reference. | C++ · CMake |
 
-## Organization
+## BloxMind
 
-### BloxMind
+<div align="center">
+
+<a href="https://github.com/BloxMind-studio">
+  <img src="https://img.shields.io/badge/Organization-BloxMind_studio-6e40c9?style=for-the-badge&logo=github&logoColor=white" alt="BloxMind studio" />
+</a>
+
+</div>
 
 AI tooling for creating Roblox games, split across a studio of repositories.
 
@@ -74,10 +109,16 @@ The core engine is developed privately inside the organization.
 
 - **AnyPS5** · documentation fixes merged into the relinker's option reference ([#25686](https://github.com/boykopovar/AnyPS5/pull/25686), [#25748](https://github.com/boykopovar/AnyPS5/pull/25748))
 
-## GitHub stats
+## GitHub activity
 
-[![Ali's GitHub stats](https://github-readme-stats.vercel.app/api?username=YUouriii&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/YUouriii)
-[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YUouriii&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/YUouriii)
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=YUouriii&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YUouriii&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=YUouriii&theme=tokyonight&hide_border=true" alt="Streak" />
+
+</div>
 
 ## Now
 
@@ -91,6 +132,8 @@ The core engine is developed privately inside the organization.
 - Organization: [BloxMind-studio](https://github.com/BloxMind-studio)
 
 <div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:6e40c9&height=120&section=footer" alt="footer" />
 
 ⭐ If something of mine is useful to you, a star is appreciated.
 
